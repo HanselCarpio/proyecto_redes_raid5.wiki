@@ -39,3 +39,9 @@ El siguiente paso a seguir es el de seleccionar los dos proyectos
 ![](https://github.com/HanselCarpio/proyecto_redes_raid5/blob/main/wiki_images/Captura%20de%20pantalla%20(65).png)
 
 Una vez realizado todos los pasos anteriores, procedemos a verificar que todo este correcto para su ejecución. 
+
+# Manual de Uso
+
+Una vez seguido todos los procedimientos para descargar e instalar el software , se esta listo para empezar a utilizarlo. Este manual de usuario es una guía paso a paso para que los usuarios puedan aprender de manera sencilla y rápida como hacer uso del programa.
+
+## Ejecutar Servidor RAID5
