@@ -1,6 +1,6 @@
 # Descripción del Proyecto
 
-El presente proyecto es elaborado con el fin de realizar un programa o aplicación que sea capaz de simular la funcionalidad de un RAID 5 mediante una conexión cliente / servidor. Es importante recalcar que los archivos se envían haciendo uso de clientes (saSEARCH) y un servidor (Controller Node) y que a la hora del envío, los archivos (libros) seleccionados se dividen en n partes y cada parte se almacena de forma individual en los nodos creados por el usuario.
+El presente proyecto es elaborado con el fin de realizar un programa o aplicación que sea capaz de simular la funcionalidad de un RAID 5 mediante una conexión cliente / servidor. Es importante recalcar que los archivos se envían haciendo uso de sockets UDP que a la hora del envío, los archivos (libros) seleccionados se dividen en n partes y cada parte se almacena de forma individual en los nodos creados por el usuario.
 
 Dicho software se realiza como un proyecto asignado por el profesor correspondiente del curso de Redes y Comunicación de Datos, dado a que se necesita evaluar lo visto en clases.
 
