@@ -2,13 +2,13 @@ El software contiene dos proyectos: CLIENT_RAID5 y SERVER_RAID5.
 
 * CLIENT_RAID5 (saSEARCH) cuenta con la parte gráfica y es donde los usuarios se pueden conectar al servidor, interactuar enviando y recibiendo archivos (libros) desde / hacía el servidor.
 
-* SERVER_TFTP (Controller Node) cuenta con algoritmos para poder levantar un servidor y llevar a cabo las peticiones de los diferentes usuarios (Clientes).
+* SERVER_RAID5 (Controller Node) cuenta con algoritmos para poder levantar un servidor y llevar a cabo las peticiones de los diferentes usuarios (Clientes).
 
 # Requerimientos
 
 * Java Development Kit (Java SE 16): https://www.oracle.com/java/technologies/javase-jdk16-downloads.html
 
-* Se puede utilizar cualquier ide para desarrollar en Java y en este caso, se desarrolló y ejecutó dicho lenguaje en Netbeans 12.4: https://www.apache.org/dyn/closer.cgi/netbeans/netbeans/12.4/Apache-NetBeans-12.4-bin-windows-x64.exe
+* Se puede utilizar cualquier IDE para desarrollar en Java y en este caso, se desarrolló y ejecutó dicho lenguaje en Netbeans 12.4: https://www.apache.org/dyn/closer.cgi/netbeans/netbeans/12.4/Apache-NetBeans-12.4-bin-windows-x64.exe
 
 * De igual forma, tambien se puede utilizar Visual Studio Code v1.56: https://code.visualstudio.com/Download
 
